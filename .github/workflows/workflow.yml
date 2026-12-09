@@ -97,3 +97,9 @@ jobs:
           # or that never expires.)
           ###########################################################
           FLEET_API_TOKEN: ${{ secrets.FLEET_API_TOKEN }}
+
+          ###########################################################
+          # The webhook URL that Fleet's activity feed is sent to
+          # (see `webhook_settings.activities_webhook` in default.yml).
+          ###########################################################
+          FLEET_ACTIVITIES_WEBHOOK_URL: ${{ secrets.FLEET_ACTIVITIES_WEBHOOK_URL }}
