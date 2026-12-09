@@ -169,14 +169,6 @@ software:
     #     - Productivity
 
     # Windows apps
-    - slug: zoom/windows
-      self_service: true
-      setup_experience: true
-      categories:
-        - Communication
-      post_install_script:
-        path: ../platforms/windows/scripts/zoom-post-install.ps1
-
     # …
     # - slug: slack/windows # Slack for Windows
     #   self_service: true
@@ -192,6 +184,12 @@ software:
     # …
 
     # Windows custom packages
+    - path: ../platforms/windows/software/zoom.yml
+      self_service: true
+      setup_experience: true
+      categories:
+        - Communication
+
     # …
 
     # Linux custom packages
