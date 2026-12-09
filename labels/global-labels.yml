@@ -1,0 +1,14 @@
+###########################################################
+# Global labels — miscellaneous host groupings that don't
+# belong to a single platform or fleet.
+#
+# "Engineering department" is sourced from your IdP:
+# add hosts here via the Fleet API or your IdP integration
+# as group membership changes.
+#
+# Read more:
+#   • https://fleetdm.com/docs/configuration/yaml-files#labels
+###########################################################
+- name: Engineering department
+  description: Devices belonging to members of the Engineering department (populated from IdP group membership)
+  label_membership_type: manual
