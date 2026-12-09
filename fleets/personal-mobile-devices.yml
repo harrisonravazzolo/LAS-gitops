@@ -68,6 +68,20 @@ controls:
   #   deadline: "2030-04-01"
   #   minimum_version: "18.5"
 
+  ###########################################################
+  # Windows update deadline for personal Windows devices.
+  #
+  # deadline_days: days after a update is released before it
+  # is required. grace_period_days: days after the deadline
+  # before Fleet forces a restart.
+  #
+  # Read more:
+  #   • https://fleetdm.com/docs/configuration/yaml-files#windows-updates
+  ###########################################################
+  windows_updates:
+    deadline_days: 30
+    grace_period_days: 7
+
 ###########################################################
 # Apps to make available from the Apple App Store or Google Play
 ###########################################################
