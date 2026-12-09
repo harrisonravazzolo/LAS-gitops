@@ -1,0 +1,17 @@
+- name: Windows - DNS set to Cloudflare (1.1.1.1)
+  query: >-
+    SELECT 1 FROM interface_details
+    WHERE dns_server_search_order LIKE '%1.1.1.1%'
+    AND dns_server_search_order IS NOT NULL
+    AND dns_server_search_order != ''
+    AND connection_id IS NOT NULL
+    AND connection_id != '';
+  critical: false
+  platform: windows
+  description: >-
+    All Windows network adapters should use Cloudflare DNS (1.1.1.1) as their
+    primary DNS server. Using an unmanaged or unknown DNS server can allow
+    DNS-based tracking, ad injection, or redirect attacks.
+  resolution: Fleet will automatically set DNS to 1.1.1.1 on all active network adapters on this device.
+  run_script:
+    path: ../scripts/set-dns-cloudflare.ps1
