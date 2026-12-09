@@ -10,11 +10,6 @@
 # Read more:
 #   • https://fleetdm.com/docs/configuration/yaml-files#labels
 ###########################################################
-- name: Uptime over 30 days
-  description: Hosts that have not rebooted in more than 30 days
-  label_membership_type: dynamic
-  query: SELECT 1 FROM uptime WHERE days > 30;
-
 - name: Engineering department
   description: Devices belonging to members of the Engineering department (matched from IdP department attribute)
   label_membership_type: host_vitals
