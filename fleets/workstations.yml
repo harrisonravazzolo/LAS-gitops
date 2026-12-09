@@ -184,6 +184,12 @@ software:
     # …
 
     # Windows custom packages
+    - path: ../platforms/windows/software/zoom.yml
+      self_service: true
+      setup_experience: true
+      categories:
+        - Communication
+
     # …
 
     # Linux custom packages
