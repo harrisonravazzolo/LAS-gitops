@@ -72,17 +72,15 @@ controls:
   windows_settings:
     configuration_profiles:
       - paths: ../platforms/windows/configuration-profiles/*.xml
-
-  ###########################################################
-  # Managed disk encryption
-  #
-  # To enable and enforce disk encryption with key escrow on
-  # all supported platforms, uncomment `enable_disk_encryption`.
-  #
-  # Read more here:
-  #   • https://fleetdm.com/guides/enforce-disk-encryption
-  ###########################################################
-  enable_disk_encryption: true
+    ###########################################################
+    # Enable BitLocker with recovery key escrow and require
+    # end users to set a startup PIN.
+    #
+    # Read more here:
+    #   • https://fleetdm.com/guides/enforce-disk-encryption
+    ###########################################################
+    enable_disk_encryption: true
+    require_bitlocker_pin: true
 
   ###########################################################
   # Managed OS updates
