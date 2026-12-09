@@ -90,6 +90,14 @@ software:
     ###########################################################
     # iOS apps
     ###########################################################
+    - app_store_id: "1423538627" # 1.1.1.1 + WARP (Cloudflare WARP client)
+      display_name: "Cloudflare WARP"
+      platform: ios
+      self_service: true
+      setup_experience: true
+      categories:
+        - Utilities
+
     # …
     # - app_store_id: "618783545" # Slack
     #   display_name: "Slack"
@@ -102,6 +110,14 @@ software:
     ###########################################################
     # iPadOS apps
     ###########################################################
+    - app_store_id: "1423538627" # 1.1.1.1 + WARP (Cloudflare WARP client)
+      display_name: "Cloudflare WARP"
+      platform: ipados
+      self_service: true
+      setup_experience: true
+      categories:
+        - Utilities
+
     # …
     # - app_store_id: "618783545" # Slack
     #   display_name: "Slack"
@@ -115,6 +131,12 @@ software:
     ###########################################################
     # Android apps
     ###########################################################
+    - app_store_id: "com.cloudflare.onedotonedotonedotone" # Cloudflare WARP
+      display_name: "Cloudflare WARP"
+      platform: android
+      self_service: true
+      setup_experience: true
+
     # …
     # - app_store_id: "com.Slack" # Slack
     #   platform: android
