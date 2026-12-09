@@ -59,6 +59,18 @@ org_settings:
       enable_activities_webhook: true
       destination_url: $FLEET_ACTIVITIES_WEBHOOK_URL
 
+    ###########################################################
+    # Notify this webhook whenever a policy transitions from
+    # passing to failing. Uses the same destination as the
+    # activity feed webhook above.
+    #
+    # Read more:
+    #   • https://fleetdm.com/docs/configuration/yaml-files#webhook-settings
+    ###########################################################
+    failing_policies_webhook:
+      enable_failing_policies_webhook: true
+      destination_url: $FLEET_ACTIVITIES_WEBHOOK_URL
+
   ###########################################################
   # Uncomment to use single sign-on (SSO) for admins accessing Fleet.
   #
