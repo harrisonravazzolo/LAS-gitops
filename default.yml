@@ -43,6 +43,22 @@ org_settings:
     ###########################################################
     transparency_url: https://pointerpointer.com
 
+  webhook_settings:
+    ###########################################################
+    # Send every entry in Fleet's activity feed to a webhook
+    # for monitoring.
+    #
+    # Note: The destination URL is configured as a repository
+    # "secret" because anyone who has it can read or write to
+    # the webhook.
+    #
+    # Read more:
+    #   • https://fleetdm.com/docs/configuration/yaml-files#webhook-settings
+    ###########################################################
+    activities_webhook:
+      enable_activities_webhook: true
+      destination_url: $FLEET_ACTIVITIES_WEBHOOK_URL
+
   ###########################################################
   # Uncomment to use single sign-on (SSO) for admins accessing Fleet.
   #
