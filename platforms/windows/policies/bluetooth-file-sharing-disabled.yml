@@ -1,0 +1,15 @@
+- name: Windows - Bluetooth file sharing disabled
+  query: >-
+    SELECT 1 FROM registry
+    WHERE path = 'HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Bluetooth\AllowOBEXProtocol'
+    AND CAST(data AS INTEGER) = 0;
+  critical: false
+  platform: windows
+  description: >-
+    Bluetooth file sharing (OBEX Object Push Profile) must be disabled. When
+    enabled, any nearby device can send files to this computer over Bluetooth
+    without authentication, creating a data exfiltration and malware delivery
+    risk.
+  resolution: Fleet will automatically disable Bluetooth file sharing on this device.
+  run_script:
+    path: ../scripts/disable-bluetooth-file-sharing.ps1
